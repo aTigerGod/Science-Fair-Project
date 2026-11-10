@@ -11,6 +11,7 @@ class SkinLayer:
             -self.absorption * self.thickness
         )
 
+print("All thicknesses will be based on typical human skin values for each layer.")
 # User inputs thicknesses in centimeters
 epidermis_thickness = float(
     input("Enter epidermis thickness (cm): ")
