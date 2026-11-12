@@ -40,7 +40,7 @@ def run_simulation():
             )
 
             #simulate light transmission through the skin layers
-            I0 = 1.0
+            I0 = 100.0
 
             I1 = epidermis.transmit(I0)
             I2 = dermis.transmit(I1)
