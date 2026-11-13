@@ -94,7 +94,7 @@ Mean Transmission: {transmissions.mean():.2f}%
 Standard Deviation: {transmissions.std():.2f}%
 Minimum Transmission: {transmissions.min():.2f}%
 Maximum Transmission: {transmissions.max():.2f}%
-95% Confidence Interval: {np.percentile(transmissions, 2.5):.2f}% 
+95% Simulation range: {np.percentile(transmissions, 2.5):.2f}% 
 to 
 {np.percentile(transmissions, 97.5):.2f}%
 """
