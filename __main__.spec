@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['c:/Users/jake_/OneDrive/Documents/GitHub/didactic-octo-goggles/Skin_simulation.py/__main__.py'],
+    ['C:/Users/jake_/OneDrive/Documents/GitHub/didactic-octo-goggles/Skin_simulation.py/__main__.py'],
     pathex=[],
     binaries=[],
     datas=[],
