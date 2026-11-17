@@ -170,7 +170,7 @@ run_button.pack(pady=15)
 output_text = tk.Text(
        root,
        width=90,
-       height=25,
+       height=27,
        font=("Consolas", 10)
 )
 output_text.pack(pady=10)
