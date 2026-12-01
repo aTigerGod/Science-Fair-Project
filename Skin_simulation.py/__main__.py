@@ -109,12 +109,12 @@ to
 #GUI WINDOW
 
 root = tk.Tk()
-root.title("Skin Layer Light Attenuation Simulator")
+root.title("Computational Skin UVA Light Attenuation Simulator")
 root.geometry("850x750")
 
 title = tk.Label(
        root,
-       text="Skin Layer Light Attenuation Simulator"
+       text="Computational Skin UVA Light Attenuation Simulator"
 )
 title.pack(pady=10)
 
