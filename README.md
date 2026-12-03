@@ -16,7 +16,7 @@ A Monte Carlo Simulation is a computational method that uses repeated random sam
 
 <img width="584" height="299" alt="Screenshot 2026-11-30 203222" src="https://github.com/user-attachments/assets/d8296468-943e-4f9f-bf09-6c957ea14a8d" />
 
-For more info, ask me some questions.
+See Science Fair Board for experiment details.
 
 
 
