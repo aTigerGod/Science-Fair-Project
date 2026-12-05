@@ -1,6 +1,9 @@
 # Science fair Skin Sim
 This is the simulation for my science fair topic, "Modeling the Effect of Artificial Skin Thickness on Ultraviolet Radiation Transmission Using a Three-Layer Skin Model and the Beer-Lambert Law." It includes the Beer-Lambert Law, and a Monte Carlo Simulation. It uses pre-set absorption coefficients, calculates transmission using the Beer-Lambert Law, and outputs in percentages. The Monte Carlo Simulation runs the trial 10,000 times, each one with random variability, and outputs results in percentages.
 
+**Download and run**
+Click this [link]([https://github.com/aTigerGod/Science-Fair-Project/raw/refs/heads/main/dist/__main__.exe](url)) to download. It will show a very simple interface because that's how good I am at coding. This will only run on windows.
+
 **HOW TO USE**
 On run, a GUI window will appear. You need to manually input skin layer thicknesses in centimeters for the epidermis, dermis, and hypodermis. Press the blue run button and the simulation will apply the Beer-Lambert Law and Monte Carlo Simulation (10,000 trials) in the box below.
 
